@@ -1,8 +1,12 @@
 ## Hi I'm Argin
 
 # 💫 About Me:
-I’m currently Pursuing BCA in TU.<br>🔭 I’m currently working as a web developer.<br>🌱 I’m currently learning React.<br>👯 I’m looking to collaborate to you .<br>😄 Pronouns: Argin.<br>⚡ Fun fact: I just want to vibe.
-
+- 🎓 Pursuing BCA | Tribhuvan University
+- 💻 Aspiring Java Full-Stack Developer
+- 🌱 Currently learning: MERN Stack
+- 🧠 Practicing: DSA in Java
+- 🤝 Open to collaborate on web dev projects
+- ⚡ Fun fact: I debug better at night
 
 ## 🌐 Socials:
 [![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://facebook.com/Sumit.bhujel.1834) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/ur_argin_bhujel) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/sumitbhujel) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/arginbhujel) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:arginbhujel@gmail.com) 
