@@ -30,11 +30,13 @@ query($userName:String!) {
 """
 
 headers = {"Authorization": f"Bearer {TOKEN}"}
+api_url = "https://" + "api.github.com" + "/graphql"
 response = requests.post(
-    "https://github.com",
+    api_url,
     json={"query": query, "variables": {"userName": USERNAME}},
     headers=headers,
 )
+
 response.raise_for_status()
 result = response.json()
 
