@@ -1,4 +1,4 @@
-name: GitHub Metrics
+name: Update Neon GitHub Stats
 
 on:
   schedule:
@@ -6,21 +6,31 @@ on:
   workflow_dispatch:
 
 jobs:
-  github-metrics:
+  build-stats:
     runs-on: ubuntu-latest
     permissions:
       contents: write
     steps:
-      - name: Generate metrics SVG
-        uses: lowlighter/metrics@latest
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
         with:
-          token: ${{ secrets.METRICS_TOKEN }}
-          user: argin18
-          template: classic
-          base: header, activity, community, repositories, metadata
-          config_timezone: Asia/Kathmandu
-          plugin_isocalendar: yes
-          plugin_isocalendar_duration: full-year
-          plugin_lines: yes
-          repositories_affiliations: owner, collaborator, organization_member
-          filename: github-metrics.svg
+          python-version: "3.11"
+
+      - name: Install dependencies
+        run: pip install requests
+
+      - name: Generate neon stats SVGs
+        env:
+          METRICS_TOKEN: ${{ secrets.METRICS_TOKEN }}
+          GITHUB_USER: argin18
+        run: python .github/scripts/generate_stats.py
+
+      - name: Commit updated SVGs
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@://github.com"
+          git add .
+          git diff --quiet && git diff --staged --quiet || (git commit -m "Update neon stats SVGs" && git push)
