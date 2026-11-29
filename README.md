@@ -26,7 +26,7 @@ const argin18: Developer = {
   role:      "Full-stack engineer",
   location:  "Building from the open web",
   currently: "building in public",
-  stack:     ["JavaScript", "TypeScript", "Java", "Python", "C", "CSS"],
+  stack:     ["JavaScript", "TypeScript", "Java", "C", "CSS"],
   mantra:    "Make useful things, then make them delightful 🚀",
 };
 ```
@@ -42,17 +42,32 @@ Goal: Full-Stack Developer
 
 ## ⚔️ Tech Arsenal
 
-<div align="center">
+### Languages
+<p align="left">
+<img src="https://skillicons.dev/icons?i=js,ts,java,python,c,php" />
+</p>
 
-<img src="https://skillicons.dev/icons?i=javascript%2Ctypescript%2Cjava%2Cpython%2Cc%2Ccss%2Cphp%2Chtml&perline=8&theme=dark" alt="Tech stack" />
+### Frontend Development
+<p align="left">
+<img src="https://skillicons.dev/icons?i=html,css,react,nextjs,tailwind,vite" />
+</p>
 
-<br/><br/>
+### Backend Development
+<p align="left">
+<img src="https://skillicons.dev/icons?i=nodejs,express" />
+</p>
 
-**🧠 AI / ML &nbsp;·&nbsp; ⚙️ Automation**
+### Databases & ORM
+<p align="left">
+<img src="https://skillicons.dev/icons?i=mongodb,mysql,postgres,redis,prisma" />
+</p>
 
-<img src="https://img.shields.io/badge/JavaScript-f1e05a?style=for-the-badge&amp;labelColor=0d1117" alt="JavaScript" /> <img src="https://img.shields.io/badge/TypeScript-3178c6?style=for-the-badge&amp;labelColor=0d1117" alt="TypeScript" /> <img src="https://img.shields.io/badge/Java-b07219?style=for-the-badge&amp;labelColor=0d1117" alt="Java" /> <img src="https://img.shields.io/badge/Python-3572A5?style=for-the-badge&amp;labelColor=0d1117" alt="Python" /> <img src="https://img.shields.io/badge/C-555555?style=for-the-badge&amp;labelColor=0d1117" alt="C" /> <img src="https://img.shields.io/badge/CSS-663399?style=for-the-badge&amp;labelColor=0d1117" alt="CSS" /> <img src="https://img.shields.io/badge/PHP-4F5D95?style=for-the-badge&amp;labelColor=0d1117" alt="PHP" /> <img src="https://img.shields.io/badge/HTML-e34c26?style=for-the-badge&amp;labelColor=0d1117" alt="HTML" />
+### Tools & Platforms
+<p align="left">
+<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,linux,vercel,cloudflare" />
+</p>
 
-</div>
+**Currently exploring:** Advanced Java, backend architecture, system design, and better software engineering practices.
 
 <div align="center"><img src="https://www.gitskins.com/api/readme-reference/divider?username=argin18&theme=neon&v=readme-reference-2" width="100%" alt="Section divider" /></div>
 
@@ -60,6 +75,17 @@ Goal: Full-Stack Developer
 
 <table>
 <tr>
+<td width="50%" valign="top">
+
+**PNOTE-showcase**
+
+An academic resource-sharing and student community platform for Nepali university students. Independently designed, developed, and maintained. .
+
+`Next.js · TypeScript · Node.js · Express · MongoDB · PostgreSQL` · `2 stars`
+
+<a href="https://github.com/argin18/PNOTE-showcase"><img src="https://img.shields.io/badge/Code-181717?style=for-the-badge&amp;labelColor=0d1117" alt="Code" /></a>
+
+</td>
 <td width="50%" valign="top">
 
 **Web_Development**
@@ -71,30 +97,8 @@ This repo hold my entire MERN Stack Journey from Button to Top level.
 <a href="https://github.com/argin18/Web_Development"><img src="https://img.shields.io/badge/Code-181717?style=for-the-badge&amp;labelColor=0d1117" alt="Code" /></a>
 
 </td>
-<td width="50%" valign="top">
-
-**C-Programming**
-
-This repo hold my BCA 2nd sem C programming related source code.
-
-`C` · `1 stars`
-
-<a href="https://github.com/argin18/C-Programming"><img src="https://img.shields.io/badge/Code-181717?style=for-the-badge&amp;labelColor=0d1117" alt="Code" /></a>
-
-</td>
 </tr>
 <tr>
-<td width="50%" valign="top">
-
-**Library-Management-System**
-
-A featured build from this profile.
-
-`JavaScript` · `1 stars`
-
-<a href="https://github.com/argin18/Library-Management-System"><img src="https://img.shields.io/badge/Code-181717?style=for-the-badge&amp;labelColor=0d1117" alt="Code" /></a>
-
-</td>
 <td width="50%" valign="top">
 
 **Expenses-Tracker**
@@ -104,6 +108,17 @@ A featured build from this profile.
 `JavaScript` · `1 stars`
 
 <a href="https://github.com/argin18/Expenses-Tracker"><img src="https://img.shields.io/badge/Code-181717?style=for-the-badge&amp;labelColor=0d1117" alt="Code" /></a>
+
+</td>
+<td width="50%" valign="top">
+
+**Library-Management-System**
+
+A featured build from this profile.
+
+`JavaScript` · `1 stars`
+
+<a href="https://github.com/argin18/Library-Management-System"><img src="https://img.shields.io/badge/Code-181717?style=for-the-badge&amp;labelColor=0d1117" alt="Code" /></a>
 
 </td>
 </tr>
@@ -150,7 +165,9 @@ A featured build from this profile.
 
 ## 🤝 Let's Build Something Meaningful
 
+I'm always interested in connecting with developers, learning from others, and working on meaningful projects.
 I build useful software and enjoy turning ambitious ideas into working products.
+If you have an interesting idea, a collaboration opportunity, or a junior developer opportunity, feel free to reach out.
 
 <a href="https://pnotes.me/"><img src="https://img.shields.io/badge/Portfolio-7B5CFF?style=for-the-badge&amp;labelColor=0d1117" alt="Portfolio" /></a>
 
