@@ -1,6 +1,5 @@
 import os
 import requests
-from datetime import datetime
 
 TOKEN = os.environ.get("METRICS_TOKEN")
 USERNAME = "argin18"
@@ -36,7 +35,13 @@ response = requests.post(
     json={"query": query, "variables": {"userName": USERNAME}},
     headers=headers,
 )
-data = response.json()["data"]["user"]
+response.raise_for_status()
+result = response.json()
+
+if "errors" in result:
+    raise RuntimeError(f"GraphQL Error: {result['errors']}")
+
+data = result["data"]["user"]
 
 stars = sum(repo["stargazerCount"] for repo in data["repositories"]["nodes"])
 repos = data["repositories"]["totalCount"]
