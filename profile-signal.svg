@@ -23,7 +23,7 @@
   <!-- Card 2: Contributions -->
   <rect x="233" y="84" width="182" height="102" rx="12" fill="#0f172a" fill-opacity="0.7" stroke="#3b2667" stroke-width="1.5"/>
   <text x="249" y="110" fill="#94a3b8" font-family="Segoe UI, Ubuntu, sans-serif" font-size="13" font-weight="600">Contributions</text>
-  <text x="249" y="148" fill="#d946ef" font-family="Segoe UI, Ubuntu, sans-serif" font-size="30" font-weight="700">722</text>
+  <text x="249" y="148" fill="#d946ef" font-family="Segoe UI, Ubuntu, sans-serif" font-size="30" font-weight="700">709</text>
   <rect x="249" y="166" width="120" height="5" rx="2.5" fill="#d946ef"/>
 
   <!-- Card 3: Repos -->
