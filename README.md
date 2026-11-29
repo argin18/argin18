@@ -127,26 +127,20 @@ A featured build from this profile.
 
 <div align="center">
 
-<img src="https://www.gitskins.com/api/section/stats?username=argin18&theme=neon&v=neon-circuit-stats-1" width="100%" alt="GitHub stats" />
+<img src="./profile-signal.svg" width="100%" alt="Profile Signal" />
 
 <br/>
 
-<img src="https://www.gitskins.com/api/section/heatmap?username=argin18&theme=neon&style=aura" width="100%" alt="Contribution activity" />
+<img src="./contribution-activity.svg" width="100%" alt="Contribution Activity" />
 
 </div>
 
 <div align="center"><img src="https://www.gitskins.com/api/readme-reference/divider?username=argin18&theme=neon&v=readme-reference-2" width="100%" alt="Section divider" /></div>
 
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/heatmap?username=argin18&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F185939131%3Fu%3D8c317cd21c6f1cfced9ceb9718d15b8afe2ec5af%26v%3D4" alt="argin18 heatmap visual" />
-</p>
-
-<div align="center"><img src="https://www.gitskins.com/api/readme-reference/divider?username=argin18&theme=neon&v=readme-reference-2" width="100%" alt="Section divider" /></div>
-
 ## 🏆 Beyond the Code
 
-* 🧠 **Profile signal:** 204 contributions in the last year
-* 🚀 **Builder energy:** 11 public repositories
+* 🧠 **Profile signal:** 706 contributions in the last year (public + private)
+* 🚀 **Builder energy:** 19 repositories
 * ⭐ **Community signal:** 6 stars across featured work
 * 🗣️ **Open to:** interesting collaborations and useful products
 
