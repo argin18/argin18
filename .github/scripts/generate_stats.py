@@ -30,7 +30,7 @@ query($userName:String!) {
 """
 
 headers = {"Authorization": f"Bearer {TOKEN}"}
-api_url = "https://" + "api.github.com" + "/graphql"
+api_url = "https://" + "://github.com" + "/graphql"
 response = requests.post(
     api_url,
     json={"query": query, "variables": {"userName": USERNAME}},
@@ -52,9 +52,10 @@ calendar = data["contributionsCollection"]["contributionCalendar"]
 total_contributions = calendar["totalContributions"]
 weeks = calendar["weeks"]
 
-# 1. Generate Profile Signal SVG (Neon Style)
 svg_ns = "http://" + "www.w3.org" + "/2000/svg"
-signal_svg = f"""<svg width="850" height="210" viewBox="0 0 850 210" fill="none" xmlns="http://w3.org" to xmlns="{svg_ns}">
+
+# 1. Generate Profile Signal SVG (Neon Style)
+signal_svg = f"""<svg width="850" height="210" viewBox="0 0 850 210" fill="none" xmlns="{svg_ns}">
   <defs>
     <linearGradient id="bgGrad" x1="0" y1="0" x2="850" y2="210" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#0b1021"/>
@@ -119,7 +120,7 @@ for w_idx, week in enumerate(weeks[-52:]):
         fill = get_neon_color(day["contributionCount"])
         cells.append(f'<rect x="{x}" y="{y}" width="11" height="11" rx="2.5" fill="{fill}"/>')
 
-heatmap_svg = f"""<svg width="850" height="215" viewBox="0 0 850 215" fill="none" xmlns="http://w3.org" to xmlns="{svg_ns}">
+heatmap_svg = f"""<svg width="850" height="215" viewBox="0 0 850 215" fill="none" xmlns="{svg_ns}">
   <defs>
     <linearGradient id="bgGrad2" x1="0" y1="0" x2="850" y2="215" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#0b1021"/>
