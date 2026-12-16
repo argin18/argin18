@@ -1,6 +1,12 @@
 <div align="center">
 
-<a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=argin18"><img src="https://www.gitskins.com/api/readme-reference/hero?username=argin18&theme=neon&role=Frontend%20or%20full-stack%20engineer&location=Building%20from%20the%20open%20web&v=readme-reference-2" width="100%" alt="Sumit Bhujel profile banner" /></a>
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-map?username=argin18&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/metro-map?username=argin18&mode=dark&v=2026-11-11" width="100%" alt="Sumit Bhujel's repositories as a metro map, one line per language" />
+</picture>
+
+
+<!-- <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=argin18"><img src="https://www.gitskins.com/api/readme-reference/hero?username=argin18&theme=neon&role=Frontend%20or%20full-stack%20engineer&location=Building%20from%20the%20open%20web&v=readme-reference-2" width="100%" alt="Sumit Bhujel profile banner" /></a> -->
 
 <br/>
 
